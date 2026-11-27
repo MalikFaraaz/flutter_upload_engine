@@ -248,17 +248,7 @@ Simulate real-world conditions:
 
 ---
 
-## 10. Documentation Links
-
-- [PRD (Product Requirements Document)](doc/PRD.md)
-- [TRD (Technical Requirements Document)](doc/TRD.md)
-- [Server Contract & Protocol](doc/SERVER_CONTRACT.md)
-- [Platform Capabilities & Limitations](doc/PLATFORM_LIMITATIONS.md)
-- [Security Guidelines](doc/SECURITY.md)
-
----
-
-## 11. Roadmap
+## 10. Roadmap
 
 - [x] **v0.1 - Core MVP:** Foreground upload queue, multipart/raw streaming, persistence, restart recovery, retry policy with jitter, throttled progress.
 - [ ] **v0.2 - Protocol Layer:** Resumable adapter contract, TUS 1.0 protocol implementation with offset acknowledgment and chunk checksums.
@@ -268,6 +258,6 @@ Simulate real-world conditions:
 
 ---
 
-## 12. License
+## 11. License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
