@@ -80,11 +80,11 @@ UploadManager (Public Facade)
 
 ## 5. Installation
 
-Add `upload_engine` to your `pubspec.yaml`:
+Add `flutter_upload_engine` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  upload_engine: ^0.0.1
+  flutter_upload_engine: ^0.0.1
   path_provider: ^2.1.2 # Recommended for persistent production storage
 ```
 
@@ -98,7 +98,7 @@ dependencies:
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:upload_engine/upload_engine.dart';
+import 'package:flutter_upload_engine/flutter_upload_engine.dart';
 
 late final UploadManager uploadManager;
 
@@ -193,10 +193,10 @@ await task.retry();
 
 ## 7. Optional UI Widgets
 
-Import ready-to-use widgets from `package:upload_engine/upload_engine_ui.dart`:
+Import ready-to-use widgets from `package:flutter_upload_engine/flutter_upload_engine_ui.dart`:
 
 ```dart
-import 'package:upload_engine/upload_engine_ui.dart';
+import 'package:flutter_upload_engine/flutter_upload_engine_ui.dart';
 
 // 1. Progress Bar with WCAG accessibility semantics
 UploadProgressBar(snapshot: taskSnapshot);

@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:upload_engine/src/utils/progress_math.dart';
+import 'package:flutter_upload_engine/src/utils/progress_math.dart';
 
 void main() {
   group('ProgressMath', () {

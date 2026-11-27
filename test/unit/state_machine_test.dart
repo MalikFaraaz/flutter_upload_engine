@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:upload_engine/upload_engine.dart';
-import 'package:upload_engine/src/core/state_machine.dart';
+import 'package:flutter_upload_engine/flutter_upload_engine.dart';
+import 'package:flutter_upload_engine/src/core/state_machine.dart';
 
 void main() {
   group('StateMachine', () {

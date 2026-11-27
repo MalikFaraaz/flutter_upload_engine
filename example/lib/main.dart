@@ -1,8 +1,8 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:upload_engine/upload_engine.dart';
-import 'package:upload_engine/upload_engine_ui.dart';
+import 'package:flutter_upload_engine/flutter_upload_engine.dart';
+import 'package:flutter_upload_engine/flutter_upload_engine_ui.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

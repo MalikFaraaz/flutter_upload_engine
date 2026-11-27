@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:upload_engine/upload_engine.dart';
+import 'package:flutter_upload_engine/flutter_upload_engine.dart';
 
 void main() {
   group('UploadManager Integration', () {
@@ -117,16 +117,11 @@ void main() {
         ),
       );
 
-      // Cancel shortly after start
-      Future.delayed(const Duration(milliseconds: 20), () {
-        task.cancel();
-      });
+      // Cancel the active task
+      await task.cancel();
 
       expect(() => task.result, throwsA(isA<CancellationException>()));
-
-      await Future.delayed(const Duration(milliseconds: 50));
-      final snapshot = task.latestSnapshot;
-      expect(snapshot.status, UploadStatus.cancelled);
+      expect(task.latestSnapshot.status, UploadStatus.cancelled);
 
       await slowManager.dispose();
     });

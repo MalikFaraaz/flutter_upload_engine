@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:upload_engine/upload_engine.dart';
+import 'package:flutter_upload_engine/flutter_upload_engine.dart';
 
 class DeterministicRandom implements Random {
   final double value;

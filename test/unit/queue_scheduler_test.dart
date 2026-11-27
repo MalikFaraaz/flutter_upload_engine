@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:upload_engine/upload_engine.dart';
-import 'package:upload_engine/src/core/queue_scheduler.dart';
+import 'package:flutter_upload_engine/flutter_upload_engine.dart';
+import 'package:flutter_upload_engine/src/core/queue_scheduler.dart';
 
 void main() {
   group('QueueScheduler', () {

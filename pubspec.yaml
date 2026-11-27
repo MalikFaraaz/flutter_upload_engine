@@ -1,4 +1,4 @@
-name: upload_engine
+name: flutter_upload_engine
 description: "A dependable, backend-agnostic foreground upload engine for Flutter with persistent queueing and retries."
 version: 0.0.1
 homepage: https://github.com/MalikFaraaz/flutter_upload_engine

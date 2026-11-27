@@ -1,4 +1,4 @@
-/// Optional ready-to-use Flutter UI widgets for upload_engine.
+/// Optional ready-to-use Flutter UI widgets for flutter_upload_engine.
 library;
 
 export 'src/ui/upload_progress_bar.dart';
